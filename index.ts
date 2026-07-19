@@ -1,5 +1,7 @@
 import * as fs from "fs";
-import { isObject, isString, isNumber } from "util";
+
+const isString = (v: any): v is string => typeof v === "string";
+const isNumber = (v: any): v is number => typeof v === "number";
 
 export interface Star {
   x: number;
